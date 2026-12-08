@@ -17,3 +17,11 @@ Thumbs.db
 # If you ever want to exclude it, uncomment the line below:
 # *.xlsx
 live_readings.db
+.env
+*.log
+live_readings.db
+*.BACKUP_*.xlsx
+Millenial_Sigenergy_Data_*.csv
+diagnosis_*.csv
+anomalies.csv
+corrections.csv

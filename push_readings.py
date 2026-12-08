@@ -56,8 +56,8 @@ TOU_CONFIG_FILE = Path(__file__).parent / "tou_tariffs.json"
 # Virtual meter serial numbers -> (column in hourly sheet, display name)
 METERS = {
     "Solar":              "Total Solar Production Energy (kWh)",
-    "Battery Charge":     "Total Battery Charge Energy (kWh)",
-    "Battery Discharge":  "Total Battery Discharge Energy (kWh)",
+    "BatteryCharge":     "Total Battery Charge Energy (kWh)",
+    "BatteryDischarge":  "Total Battery Discharge Energy (kWh)",
 }
 
 # SA timezone offset
